@@ -29,11 +29,7 @@ npm install
 
 2. **Configure environment variables**
 
-Copy `.env.example` to `.env` and add your API keys:
-
-```bash
-cp .env.example .env
-```
+Create `.env` File  and add your API keys:
 
 Edit `.env` and add your Google API key:
 
@@ -83,11 +79,11 @@ See API Endpoints section above for complete endpoint documentation and usage ex
 
 ## Environment Variables
 
-| Variable | Description | Required |
-|----------|-------------|----------|
-| `GOOGLE_API_KEY` | Your Google Gemini API key | Yes |
-| `NODE_ENV` | Environment (development/production) | No |
-| `PORT` | Server port (default: 3000) | No |
+| Variable           | Description                          | Required |
+| ------------------ | ------------------------------------ | -------- |
+| `GOOGLE_API_KEY` | Your Google Gemini API key           | Yes      |
+| `NODE_ENV`       | Environment (development/production) | No       |
+| `PORT`           | Server port (default: 3000)          | No       |
 
 ## Troubleshooting
 
@@ -123,7 +119,9 @@ npm run build
 6. Build agents for autonomous tasks
 
 ## Resources
+
 Google Gemini API](https://ai.google.dev/)
+
 - [Google AI Studio](https://makersuite.google.com/app/apikey
 - [LangChain Docs](https://js.langchain.com/)
 - [OpenAI API](https://platform.openai.com/docs)
